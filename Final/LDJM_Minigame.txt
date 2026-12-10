@@ -1,0 +1,7 @@
+Team Members : Landon DeHart, Justin Marlatt
+Modifications made : Additional enemy combatants, movement of enemy combatants, addition of a dash and corresponding UI elements
+Biggest challenge : ensuring scripting worked as intended
+We will likely not be continuing this project, as a clean slate will allow for easier workflow. Ideas may be recycled, however.
+
+https://drive.google.com/file/d/1Pa0l3zMTHu6fICK3v64t-vg0iZm6oa0A/view?usp=sharing
+https://youtu.be/pixNq44U5VE
